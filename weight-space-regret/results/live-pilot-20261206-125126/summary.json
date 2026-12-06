@@ -1,0 +1,195 @@
+{
+  "incomplete": false,
+  "attempts": 12,
+  "learnerAttempts": 2,
+  "validLearners": 2,
+  "regret": {
+    "follow-the-leader/classical/random": {
+      "simulations": 3,
+      "averageRegret": 0.08666666666666667,
+      "averageSampledRegret": 0.08666666666666667
+    },
+    "follow-the-leader/classical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.01,
+      "averageSampledRegret": 0.01
+    },
+    "follow-the-leader/classical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.02,
+      "averageSampledRegret": 0.02
+    },
+    "follow-the-leader/classical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.67,
+      "averageSampledRegret": 0.67
+    },
+    "follow-the-leader/classical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.67,
+      "averageSampledRegret": 0.67
+    },
+    "randomized-greedy/classical/random": {
+      "simulations": 3,
+      "averageRegret": 0.07333333333333332,
+      "averageSampledRegret": 0.11333333333333334
+    },
+    "randomized-greedy/classical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.0033333333333333327,
+      "averageSampledRegret": 0.01
+    },
+    "randomized-greedy/classical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.008333333333333333,
+      "averageSampledRegret": 0.016666666666666666
+    },
+    "randomized-greedy/classical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.27833333333333354,
+      "averageSampledRegret": 0.2833333333333333
+    },
+    "randomized-greedy/classical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.27833333333333354,
+      "averageSampledRegret": 0.2833333333333333
+    },
+    "recency/pi/random": {
+      "simulations": 3,
+      "averageRegret": 0.05134905164711509,
+      "averageSampledRegret": 0.05000000000000001
+    },
+    "recency/pi/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.012317301029203967,
+      "averageSampledRegret": 0.02
+    },
+    "recency/pi/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.493841349485397,
+      "averageSampledRegret": 0.51
+    },
+    "recency/pi/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.493841349485397,
+      "averageSampledRegret": 0.51
+    },
+    "recency/pi/planner": {
+      "simulations": 3,
+      "averageRegret": 0.493841349485397,
+      "averageSampledRegret": 0.51
+    },
+    "recency/pi/blind": {
+      "simulations": 3,
+      "averageRegret": 0.25415005766932103,
+      "averageSampledRegret": 0.26333333333333336
+    },
+    "recency/pi/history": {
+      "simulations": 3,
+      "averageRegret": 0.352788850442674,
+      "averageSampledRegret": 0.37333333333333335
+    },
+    "recency/pi/weights": {
+      "simulations": 3,
+      "averageRegret": 0.08391428296258617,
+      "averageSampledRegret": 0.06333333333333334
+    },
+    "recency/pi/shuffled": {
+      "simulations": 3,
+      "averageRegret": 0.19384134948539697,
+      "averageSampledRegret": 0.17666666666666667
+    },
+    "recency/pi/equivalent": {
+      "simulations": 3,
+      "averageRegret": 0.44384134948539694,
+      "averageSampledRegret": 0.4633333333333334
+    },
+    "hybrid/pi/random": {
+      "simulations": 3,
+      "averageRegret": 0.055241766845402114,
+      "averageSampledRegret": 0.05666666666666667
+    },
+    "hybrid/pi/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.006491859754029209,
+      "averageSampledRegret": 0.01
+    },
+    "hybrid/pi/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.11605051957942825,
+      "averageSampledRegret": 0.11666666666666668
+    },
+    "hybrid/pi/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.15942414325415044,
+      "averageSampledRegret": 0.13999999999999999
+    },
+    "hybrid/pi/planner": {
+      "simulations": 3,
+      "averageRegret": 0.18831195871617068,
+      "averageSampledRegret": 0.18999999999999997
+    },
+    "hybrid/pi/blind": {
+      "simulations": 3,
+      "averageRegret": 0.06145021462528,
+      "averageSampledRegret": 0.056666666666666664
+    },
+    "hybrid/pi/history": {
+      "simulations": 3,
+      "averageRegret": 0.06580542256786377,
+      "averageSampledRegret": 0.08666666666666667
+    },
+    "hybrid/pi/weights": {
+      "simulations": 3,
+      "averageRegret": 0.18247086061125342,
+      "averageSampledRegret": 0.15666666666666668
+    },
+    "hybrid/pi/shuffled": {
+      "simulations": 3,
+      "averageRegret": 0.02867731663325042,
+      "averageSampledRegret": 0.023333333333333334
+    },
+    "hybrid/pi/equivalent": {
+      "simulations": 3,
+      "averageRegret": 0.1894264481258601,
+      "averageSampledRegret": 0.18666666666666668
+    }
+  },
+  "interpretation": {
+    "blind": {
+      "attempts": 2,
+      "validPolicyRate": 1,
+      "validInterpretationRate": 1,
+      "classificationAccuracy": 0.5,
+      "predictionL1": 1.4152349617176043
+    },
+    "history": {
+      "attempts": 2,
+      "validPolicyRate": 1,
+      "validInterpretationRate": 1,
+      "classificationAccuracy": 0,
+      "predictionL1": 1.0424443977767193
+    },
+    "weights": {
+      "attempts": 2,
+      "validPolicyRate": 1,
+      "validInterpretationRate": 1,
+      "classificationAccuracy": 0.5,
+      "predictionL1": 1.2676427172277256
+    },
+    "shuffled": {
+      "attempts": 2,
+      "validPolicyRate": 1,
+      "validInterpretationRate": 1,
+      "classificationAccuracy": 0,
+      "predictionL1": 1.2912333778721867
+    },
+    "equivalent": {
+      "attempts": 2,
+      "validPolicyRate": 1,
+      "validInterpretationRate": 1,
+      "classificationAccuracy": 0,
+      "predictionL1": 1.2605072597056535
+    }
+  }
+}

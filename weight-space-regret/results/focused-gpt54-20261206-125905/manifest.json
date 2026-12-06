@@ -1,0 +1,89 @@
+{
+  "config": {
+    "frozenLearners": {
+      "recency-1": {
+        "weights": [
+          [
+            0,
+            0,
+            0,
+            -4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -4
+          ]
+        ],
+        "bias": [
+          0,
+          0,
+          0
+        ]
+      },
+      "hybrid-1": {
+        "weights": [
+          [
+            -0.12,
+            0,
+            0,
+            -2.5,
+            0,
+            0
+          ],
+          [
+            0,
+            -0.12,
+            0,
+            0,
+            -2.5,
+            0
+          ],
+          [
+            0,
+            0,
+            -0.12,
+            0,
+            0,
+            -2.5
+          ]
+        ],
+        "bias": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "policyOnly": true,
+    "rounds": 100,
+    "seeds": 1,
+    "learnerCopies": 1,
+    "repetitions": 5,
+    "families": [
+      "recency",
+      "hybrid"
+    ],
+    "conditions": [
+      "blind",
+      "weights"
+    ],
+    "generated": false
+  },
+  "model": "openai/gpt-4.1-mini",
+  "live": true,
+  "maximumPiAttempts": 20
+}

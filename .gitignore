@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+auth.json
+*.pem
+*.key
+
+# Environments and dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pi-mock/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

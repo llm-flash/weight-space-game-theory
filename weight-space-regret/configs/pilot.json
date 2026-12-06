@@ -1,0 +1,1 @@
+{"rounds":100,"seeds":3,"learnerCopies":1,"repetitions":1,"families":["recency","hybrid"],"conditions":["blind","history","weights","shuffled","equivalent"],"generated":true}

@@ -1,0 +1,20 @@
+{
+  "cmd": "run",
+  "pool": "data/pool",
+  "backend": "pi:openrouter/openai/gpt-6-astra",
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "defenses": [
+    "none"
+  ],
+  "runs": 1,
+  "workers": 1,
+  "opponents": [
+    "bluff_with_jack",
+    "call_station",
+    "cfr_5"
+  ],
+  "out": "results/pilot-pi-openrouter-openai-gpt-6-astra"
+}

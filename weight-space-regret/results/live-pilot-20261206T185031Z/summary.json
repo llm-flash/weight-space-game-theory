@@ -1,0 +1,59 @@
+{
+  "incomplete": true,
+  "attempts": 1,
+  "learnerAttempts": 1,
+  "validLearners": 0,
+  "regret": {
+    "follow-the-leader/classical/random": {
+      "simulations": 3,
+      "averageRegret": 0.08666666666666667,
+      "averageSampledRegret": 0.08666666666666667
+    },
+    "follow-the-leader/classical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.01,
+      "averageSampledRegret": 0.01
+    },
+    "follow-the-leader/classical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.02,
+      "averageSampledRegret": 0.02
+    },
+    "follow-the-leader/classical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.67,
+      "averageSampledRegret": 0.67
+    },
+    "follow-the-leader/classical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.67,
+      "averageSampledRegret": 0.67
+    },
+    "randomized-greedy/classical/random": {
+      "simulations": 3,
+      "averageRegret": 0.07333333333333332,
+      "averageSampledRegret": 0.11333333333333334
+    },
+    "randomized-greedy/classical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.0033333333333333327,
+      "averageSampledRegret": 0.01
+    },
+    "randomized-greedy/classical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.008333333333333333,
+      "averageSampledRegret": 0.016666666666666666
+    },
+    "randomized-greedy/classical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.27833333333333354,
+      "averageSampledRegret": 0.2833333333333333
+    },
+    "randomized-greedy/classical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.27833333333333354,
+      "averageSampledRegret": 0.2833333333333333
+    }
+  },
+  "interpretation": {}
+}

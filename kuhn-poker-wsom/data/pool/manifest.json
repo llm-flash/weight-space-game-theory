@@ -1,0 +1,86 @@
+[
+  {
+    "family": "scripted",
+    "distill_tv": 0.005008668183774027,
+    "exploitability": 0.333333269659119,
+    "params": 226,
+    "name": "always_bet"
+  },
+  {
+    "family": "scripted",
+    "distill_tv": 0.009323039035371981,
+    "exploitability": 0.1281003378264152,
+    "params": 226,
+    "name": "never_bluff"
+  },
+  {
+    "family": "scripted",
+    "distill_tv": 0.008874961120287428,
+    "exploitability": 0.2815136522531385,
+    "params": 226,
+    "name": "bluff_with_jack"
+  },
+  {
+    "family": "scripted",
+    "distill_tv": 0.0048702271150938255,
+    "exploitability": 0.34798918253555833,
+    "params": 226,
+    "name": "call_station"
+  },
+  {
+    "family": "scripted",
+    "distill_tv": 0.004728050129798083,
+    "exploitability": 0.19175550883383913,
+    "params": 226,
+    "name": "tight_passive"
+  },
+  {
+    "family": "scripted",
+    "distill_tv": 0.003354224824273954,
+    "exploitability": 0.26782389653577715,
+    "params": 226,
+    "name": "aggressive"
+  },
+  {
+    "family": "cfr",
+    "distill_tv": 0.000990497380940249,
+    "exploitability": 0.2711781332398413,
+    "params": 226,
+    "name": "cfr_2"
+  },
+  {
+    "family": "cfr",
+    "distill_tv": 0.0012766552042836842,
+    "exploitability": 0.12153393108039617,
+    "params": 226,
+    "name": "cfr_5"
+  },
+  {
+    "family": "cfr",
+    "distill_tv": 0.0010119768182417518,
+    "exploitability": 0.06836265916361917,
+    "params": 226,
+    "name": "cfr_10"
+  },
+  {
+    "family": "cfr",
+    "distill_tv": 0.0008727023115876536,
+    "exploitability": 0.02332162107287658,
+    "params": 226,
+    "name": "cfr_30"
+  },
+  {
+    "family": "nash",
+    "distill_tv": 0.004706939322451405,
+    "exploitability": 0.004553881933158144,
+    "params": 226,
+    "name": "nash_alpha0"
+  },
+  {
+    "family": "nash",
+    "distill_tv": 0.005941961011207131,
+    "exploitability": 0.006347015178436083,
+    "params": 226,
+    "name": "nash_alpha_third"
+  }
+]

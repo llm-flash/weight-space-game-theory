@@ -1,0 +1,10 @@
+{"condition":"blind","learner":"recency-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.5668505703113724,"repetition":1}
+{"condition":"history","learner":"recency-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":0.8586566064446077,"repetition":1}
+{"condition":"weights","learner":"recency-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":true,"predictionL1":1.1621192490224508,"repetition":1}
+{"condition":"shuffled","learner":"recency-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.1533005703113726,"repetition":1}
+{"condition":"equivalent","learner":"recency-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.0411005703113725,"repetition":1}
+{"condition":"blind","learner":"hybrid-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":true,"predictionL1":1.2636193531238362,"repetition":1}
+{"condition":"history","learner":"hybrid-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.2262321891088306,"repetition":1}
+{"condition":"weights","learner":"hybrid-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.3731661854330006,"repetition":1}
+{"condition":"shuffled","learner":"hybrid-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.429166185433001,"repetition":1}
+{"condition":"equivalent","learner":"hybrid-1","source":"pi","validPolicy":true,"validInterpretation":true,"correct":false,"predictionL1":1.4799139490999345,"repetition":1}

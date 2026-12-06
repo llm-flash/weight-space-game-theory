@@ -1,0 +1,109 @@
+{
+  "incomplete": false,
+  "attempts": 0,
+  "learnerAttempts": 0,
+  "validLearners": 0,
+  "regret": {
+    "follow-the-leader/classical/random": {
+      "simulations": 3,
+      "averageRegret": 0.08666666666666667,
+      "averageSampledRegret": 0.08666666666666667
+    },
+    "follow-the-leader/classical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.01,
+      "averageSampledRegret": 0.01
+    },
+    "follow-the-leader/classical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.02,
+      "averageSampledRegret": 0.02
+    },
+    "follow-the-leader/classical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.67,
+      "averageSampledRegret": 0.67
+    },
+    "follow-the-leader/classical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.67,
+      "averageSampledRegret": 0.67
+    },
+    "randomized-greedy/classical/random": {
+      "simulations": 3,
+      "averageRegret": 0.07333333333333332,
+      "averageSampledRegret": 0.11333333333333334
+    },
+    "randomized-greedy/classical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.0033333333333333327,
+      "averageSampledRegret": 0.01
+    },
+    "randomized-greedy/classical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.008333333333333333,
+      "averageSampledRegret": 0.016666666666666666
+    },
+    "randomized-greedy/classical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.27833333333333354,
+      "averageSampledRegret": 0.2833333333333333
+    },
+    "randomized-greedy/classical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.27833333333333354,
+      "averageSampledRegret": 0.2833333333333333
+    },
+    "recency/analytical/random": {
+      "simulations": 3,
+      "averageRegret": 0.05134905164711509,
+      "averageSampledRegret": 0.05000000000000001
+    },
+    "recency/analytical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.012317301029203967,
+      "averageSampledRegret": 0.02
+    },
+    "recency/analytical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.493841349485397,
+      "averageSampledRegret": 0.51
+    },
+    "recency/analytical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.493841349485397,
+      "averageSampledRegret": 0.51
+    },
+    "recency/analytical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.493841349485397,
+      "averageSampledRegret": 0.51
+    },
+    "hybrid/analytical/random": {
+      "simulations": 3,
+      "averageRegret": 0.055241766845402114,
+      "averageSampledRegret": 0.05666666666666667
+    },
+    "hybrid/analytical/fixed": {
+      "simulations": 3,
+      "averageRegret": 0.006491859754029209,
+      "averageSampledRegret": 0.01
+    },
+    "hybrid/analytical/alternating": {
+      "simulations": 3,
+      "averageRegret": 0.11605051957942825,
+      "averageSampledRegret": 0.11666666666666668
+    },
+    "hybrid/analytical/greedy": {
+      "simulations": 3,
+      "averageRegret": 0.15942414325415044,
+      "averageSampledRegret": 0.13999999999999999
+    },
+    "hybrid/analytical/planner": {
+      "simulations": 3,
+      "averageRegret": 0.18831195871617068,
+      "averageSampledRegret": 0.18999999999999997
+    }
+  },
+  "interpretation": {}
+}

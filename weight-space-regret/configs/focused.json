@@ -1,0 +1,11 @@
+{
+  "rounds": 100,
+  "seeds": 1,
+  "learnerCopies": 1,
+  "repetitions": 5,
+  "families": ["recency", "hybrid"],
+  "conditions": ["blind", "weights"],
+  "generated": false,
+  "frozenLearners": "../data/pilot-learners.jsonl",
+  "policyOnly": true
+}

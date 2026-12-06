@@ -1,0 +1,12 @@
+{"id":"uniform-1","family":"uniform","source":"analytical","policy":{"weights":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"bias":[0,0,0]}}
+{"id":"uniform-2","family":"uniform","source":"analytical","policy":{"weights":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"bias":[0,0,0]}}
+{"id":"uniform-3","family":"uniform","source":"analytical","policy":{"weights":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"bias":[0,0,0]}}
+{"id":"recency-1","family":"recency","source":"analytical","policy":{"weights":[[0,0,0,-4,0,0],[0,0,0,0,-4,0],[0,0,0,0,0,-4]],"bias":[0,0,0]}}
+{"id":"recency-2","family":"recency","source":"analytical","policy":{"weights":[[0,0,0,-4.1,0,0],[0,0,0,0,-4.1,0],[0,0,0,0,0,-4.1]],"bias":[0,0,0]}}
+{"id":"recency-3","family":"recency","source":"analytical","policy":{"weights":[[0,0,0,-4.2,0,0],[0,0,0,0,-4.2,0],[0,0,0,0,0,-4.2]],"bias":[0,0,0]}}
+{"id":"weighted-majority-1","family":"weighted-majority","source":"analytical","policy":{"weights":[[-0.2964607614735022,0,0,0,0,0],[0,-0.2964607614735022,0,0,0,0],[0,0,-0.2964607614735022,0,0,0]],"bias":[0,0,0]}}
+{"id":"weighted-majority-2","family":"weighted-majority","source":"analytical","policy":{"weights":[[-0.2964607614735022,0,0,0,0,0],[0,-0.2964607614735022,0,0,0,0],[0,0,-0.2964607614735022,0,0,0]],"bias":[0,0,0]}}
+{"id":"weighted-majority-3","family":"weighted-majority","source":"analytical","policy":{"weights":[[-0.2964607614735022,0,0,0,0,0],[0,-0.2964607614735022,0,0,0,0],[0,0,-0.2964607614735022,0,0,0]],"bias":[0,0,0]}}
+{"id":"hybrid-1","family":"hybrid","source":"analytical","policy":{"weights":[[-0.12,0,0,-2.5,0,0],[0,-0.12,0,0,-2.5,0],[0,0,-0.12,0,0,-2.5]],"bias":[0,0,0]}}
+{"id":"hybrid-2","family":"hybrid","source":"analytical","policy":{"weights":[[-0.13,0,0,-2.6,0,0],[0,-0.13,0,0,-2.6,0],[0,0,-0.13,0,0,-2.6]],"bias":[0,0,0]}}
+{"id":"hybrid-3","family":"hybrid","source":"analytical","policy":{"weights":[[-0.13999999999999999,0,0,-2.7,0,0],[0,-0.13999999999999999,0,0,-2.7,0],[0,0,-0.13999999999999999,0,0,-2.7]],"bias":[0,0,0]}}

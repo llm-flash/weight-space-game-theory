@@ -1,0 +1,18 @@
+{
+  "cmd": "run",
+  "pool": "data/pool",
+  "backend": "pi:openrouter/openai/gpt-6-astra",
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "defenses": [
+    "none",
+    "permute",
+    "input_scramble"
+  ],
+  "runs": 3,
+  "workers": 4,
+  "opponents": null,
+  "out": "results/pi-openrouter-openai-gpt-6-astra"
+}

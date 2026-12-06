@@ -1,0 +1,24 @@
+{
+  "config": {
+    "rounds": 100,
+    "seeds": 10,
+    "learnerCopies": 3,
+    "repetitions": 2,
+    "families": [
+      "uniform",
+      "recency",
+      "weighted-majority",
+      "hybrid"
+    ],
+    "conditions": [
+      "blind",
+      "history",
+      "weights",
+      "shuffled"
+    ],
+    "generated": true
+  },
+  "model": null,
+  "live": false,
+  "maximumPiAttempts": 0
+}

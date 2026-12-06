@@ -1,0 +1,2 @@
+{"id":"recency-1","family":"recency","source":"pi","policy":{"weights":[[0,0,0,-4,0,0],[0,0,0,0,-4,0],[0,0,0,0,0,-4]],"bias":[0,0,0]}}
+{"id":"hybrid-1","family":"hybrid","source":"pi","policy":{"weights":[[-0.12,0,0,-2.5,0,0],[0,-0.12,0,0,-2.5,0],[0,0,-0.12,0,0,-2.5]],"bias":[0,0,0]}}
